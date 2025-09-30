@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitFlex - Your Personal Fitness Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">FitFlex</h1>
+            <nav>
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#workouts">Workouts</a></li>
+                    <li><a href="#progress">Progress</a></li>
+                    <li><a href="#settings">Settings</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="dashboard" class="active-section">
+            <h2>Welcome to FitFlex!</h2>
+            <p>Your journey to a healthier you starts here.</p>
+            <div class="dashboard-widgets">
+                <div class="widget">
+                    <h3>Today's Focus</h3>
+                    <p>Upper Body Strength</p>
+                    <button class="btn">Start Workout</button>
+                </div>
+                <div class="widget">
+                    <h3>Calories Burned (Today)</h3>
+                    <p class="data">350 kcal</p>
+                </div>
+                <div class="widget">
+                    <h3>Recent Activity</h3>
+                    <ul>
+                        <li><span class="activity-date">2 days ago:</span> Ran 5k</li>
+                        <li><span class="activity-date">4 days ago:</span> Yoga Session</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="workouts" class="hidden-section">
+            <h2>Log Your Workout</h2>
+            <form id="workout-form">
+                <div class="form-group">
+                    <label for="workout-type">Workout Type:</label>
+                    <input type="text" id="workout-type" placeholder="e.g., Running, Weightlifting, Yoga" required>
+                </div>
+                <div class="form-group">
+                    <label for="workout-duration">Duration (minutes):</label>
+                    <input type="number" id="workout-duration" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="workout-calories">Estimated Calories Burned:</label>
+                    <input type="number" id="workout-calories" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="workout-notes">Notes:</label>
+                    <textarea id="workout-notes" rows="3" placeholder="How did it feel?"></textarea>
+                </div>
+                <button type="submit" class="btn">Add Workout</button>
+            </form>
+            <h3>Your Logged Workouts</h3>
+            <ul id="workout-list">
+                <!-- Workouts will be added here by JavaScript -->
+            </ul>
+        </section>
+
+        <section id="progress" class="hidden-section">
+            <h2>Your Progress</h2>
+            <p>Visualizations and key metrics will appear here.</p>
+            <div class="progress-charts">
+                <div class="chart-placeholder">
+                    <p>Chart: Weekly Activity</p>
+                    <!-- In a real app, you'd integrate a charting library like Chart.js -->
+                </div>
+                <div class="chart-placeholder">
+                    <p>Chart: Weight Trend</p>
+                </div>
+            </div>
+            <h3>Goals</h3>
+            <ul>
+                <li>Run a 10k by end of year (50% complete)</li>
+                <li>Lift 100kg bench press (Goal Pending)</li>
+            </ul>
+        </section>
+
+        <section id="settings" class="hidden-section">
+            <h2>Settings</h2>
+            <p>Customize your FitFlex experience.</p>
+            <form>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" value="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="goal-weight">Goal Weight (kg):</label>
+                    <input type="number" id="goal-weight" value="75">
+                </div>
+                <button type="submit" class="btn">Save Settings</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 FitFlex. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
